@@ -286,16 +286,7 @@ requests         # API calls
 
 ---
 
-## 🔮 Future Enhancements
 
-### **During Internship:**
-- [ ] TensorRT optimization for NVIDIA Jetson
-- [ ] YOLOv5/v3 alternative for Jetson compatibility
-- [ ] Ground truth accuracy validation
-- [ ] Confidence threshold tuning
-- [ ] Real-time alerts system
-- [ ] Historical data analytics
-- [ ] Multi-gate simultaneous monitoring
 
 ---
 
